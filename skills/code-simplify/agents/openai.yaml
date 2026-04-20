@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Simplify"
+  short_description: "Simplify AI-generated code for humans"
+  default_prompt: "Use $code-simplify to analyze AI-generated or overcomplicated code, remove low-value complexity, improve naming and structure, and either produce a simplify review report or apply a behavior-preserving simplification refactor."

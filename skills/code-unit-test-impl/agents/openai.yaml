@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unit Test Implementer"
+  short_description: "Add behavior-focused unit tests and improve coverage without padding with low-value mock tests"
+  default_prompt: "Use $code-unit-test-impl to add behavior-focused unit tests for an existing project, module, file, class, or method and improve coverage without relying on low-signal mock-heavy tests."

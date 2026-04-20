@@ -1,0 +1,4 @@
+interface:
+  display_name: "Static Analysis Fixer"
+  short_description: "Resolve Java static-analysis build failures by matching the repo's existing fix and suppression patterns"
+  default_prompt: "Use $fix-static-analysis to investigate a Java static-analysis failure, determine whether the repo normally fixes or suppresses it, apply the smallest matching resolution, and verify the result."

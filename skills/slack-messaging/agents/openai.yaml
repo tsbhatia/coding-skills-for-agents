@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slack Messaging"
+  short_description: "Read, search, and send Slack messages via the Slack Web API"
+  default_prompt: "Use $slack-messaging to check Slack API authentication, resolve channels, read or search messages, summarize threads, and send or react to messages only after user confirmation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Module Refactor"
+  short_description: "Behavior-preserving structural and ownership refactors"
+  default_prompt: "Use $code-refactor-module to either review a code area for package, module, ownership, and bad-abstraction smells and write a handoff report, or apply a behavior-preserving refactor that matches the repo's established structure and verify behavior stays unchanged."
